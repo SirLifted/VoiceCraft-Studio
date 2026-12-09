@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VoiceCraft Studio</string>
+    <string name="tab_record">Studio</string>
+    <string name="tab_beats">Beats</string>
+    <string name="tab_sounds">Sounds</string>
+    <string name="tab_cover">Cover Art</string>
+    <string name="tab_master">Mastering</string>
+</resources>

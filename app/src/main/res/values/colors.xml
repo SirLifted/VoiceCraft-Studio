@@ -1,0 +1,7 @@
+<resources>
+    <color name="studio_black">#0D0F14</color>
+    <color name="studio_card">#161A23</color>
+    <color name="studio_accent">#00E5FF</color>
+    <color name="studio_secondary">#7C4DFF</color>
+    <color name="ic_launcher_background">#F9D8EC</color>
+</resources>
